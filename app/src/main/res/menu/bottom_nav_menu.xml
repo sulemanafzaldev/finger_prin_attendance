@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/allUsersFragment"
+        android:icon="@drawable/ic_all_user"
+        android:title="All User" />
+
+    <item
+        android:id="@+id/fingerprintScanningFragment"
+        android:icon="@drawable/ic_finguer"
+        android:title="Favorites" />
+
+    <item
+        android:id="@+id/settingsFragment"
+        android:icon="@drawable/setting"
+        android:title="Settings" />
+
+</menu>

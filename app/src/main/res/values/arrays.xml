@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="data">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+
+    <string-array name="template">
+        <item>GAT 1012–2019</item>
+        <item>ISO 19794–2:2005</item>
+        <item>ISO 19794–2:2011</item>
+        <item>ANSI 378–2004</item>
+        <item>ANSI 378–2009</item>
+    </string-array>
+
+    <string-array name="image">
+        <item>BMP</item>
+        <item>RAW</item>
+        <item>JPEG2000</item>
+        <item>WSQ</item>
+    </string-array>
+
+    <string-array name="fir">
+        <item>JPEG2000</item>
+        <item>WSQ</item>
+    </string-array>
+
+    <string-array name="baud_rate">
+        <item>9600</item>
+        <item>19200</item>
+        <item>38400</item>
+        <item>57600</item>
+        <item>115200</item>
+        <item>230400</item>
+        <item>460800</item>
+        <item>921600</item>
+    </string-array>
+
+    <string-array name="cert_file_type">
+        <item>DEVICE_CERT</item>
+        <item>HOST_CERT</item>
+        <item>RESERVED_CERT_1</item>
+        <item>RESERVED_CERT_2</item>
+        <item>UIDAI_CERT_PROD</item>
+        <item>UIDAI_CERT_PRE_PROD</item>
+        <item>UIDAI_CERT_STAGING</item>
+        <item>RESERVED_UIDAI_CERT_1</item>
+        <item>RESERVED_UIDAI_CERT_2</item>
+    </string-array>
+
+    <string-array name="f_type">
+        <item>FIR</item>
+        <item>0</item>
+        <item>FMR</item>
+        <item>1</item>
+    </string-array>
+
+    <string-array name="speed">
+        <item>1MHz</item>
+        <item>2MHz</item>
+        <item>3MHz</item>
+        <item>4MHz</item>
+        <item>5MHz</item>
+        <item>6MHz</item>
+        <item>7MHz</item>
+        <item>8MHz</item>
+        <item>9MHz</item>
+        <item>10MHz</item>
+    </string-array>
+
+</resources>

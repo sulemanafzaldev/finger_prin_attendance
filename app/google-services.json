@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "770046826230",
+    "project_id": "fingerprintattendance-e7c97",
+    "storage_bucket": "fingerprintattendance-e7c97.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:770046826230:android:7a31db5cdda1d946f23ed7",
+        "android_client_info": {
+          "package_name": "com.example.fingerprint"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB69c3zF91_C8khs5JQIeP3TiEewX9GzKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

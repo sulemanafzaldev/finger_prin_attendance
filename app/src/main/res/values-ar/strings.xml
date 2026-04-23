@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تجربة البصمة</string>
+    <string name="text_log">السجل</string>
+
+    <string name="text_device">الجهاز</string>
+    <string name="text_info">معلومات الصورة</string>
+    <string name="text_template">رفع القالب</string>
+    <string name="text_template_Type">نوع القالب: </string>
+    <string name="text_user_id">أدخل معرف المستخدم: </string>
+    <string name="text_buffer_id">أدخل معرف التخزين المؤقت: </string>
+    <string name="text_buffer_id_hint">&#160;0 ~ %1$d</string>
+
+    <string name="text_image_Type">نوع الصورة: </string>
+    <string name="text_fir_Type">نوع FIR: </string>
+
+    <string name="title_device">الجهاز</string>
+    <string name="title_finger">الإصبع</string>
+    <string name="title_module">الوحدة (Module)</string>
+    <string name="title_host">المضيف (Host)</string>
+    <string name="title_tools">الأدوات</string>
+    <string name="title_fir">FIR (ISO 19794-4:2005)</string>
+
+    <string name="check_save">حفظ تلقائي</string>
+
+    <string name="text_com">منفذ COM:</string>
+    <string name="text_com_default">/dev/ttyHSL2</string>
+    <string name="text_BAUDRATE">معدل الباود</string>
+
+    <string name="text_detect_finger">كشف الإصبع</string>
+    <string name="text_sdk_version">إصدار SDK</string>
+    <string name="text_capture_finger">التقاط البصمة</string>
+    <string name="text_capture_finger_success">تم التقاط البصمة بنجاح</string>
+
+    <string name="text_finger_image_size">حجم الصورة</string>
+
+    <string name="text_upload_image">رفع الصورة</string>
+    <string name="text_device_version">إصدار الجهاز:</string>
+    <string name="text_device_sn">الرقم التسلسلي للجهاز:</string>
+    <string name="text_enroll_finger">تسجيل الإصبع</string>
+    <string name="text_enroll_finger_success">تم تسجيل الإصبع بنجاح</string>
+
+    <string name="text_match_finger">مطابقة الإصبع</string>
+    <string name="text_match_finger_success">تمت المطابقة بنجاح</string>
+
+    <string name="text_delete_finger">حذف الإصبع</string>
+    <string name="text_delete_finger_success">تم حذف الإصبع بنجاح</string>
+
+    <string name="text_clear_finger">مسح القوالب</string>
+    <string name="text_search_finger">البحث عن الإصبع</string>
+    <string name="text_upload_finger">رفع قالب الإصبع</string>
+    <string name="text_upload_finger_success">تم رفع قالب الإصبع بنجاح</string>
+
+    <string name="text_init_alg">تهيئة الخوارزمية</string>
+    <string name="text_init_alg_success">تمت تهيئة الخوارزمية بنجاح</string>
+    <string name="text_please_capture_finger">يرجى التقاط صورة الإصبع أولاً</string>
+    <string name="text_please_upload_template_or_show">يرجى رفع قالب من الوحدة أو عرض القالب أولاً</string>
+
+    <string name="text_please_capture_or_upload">يرجى التقاط صورة الإصبع أو رفع قالب من الوحدة أولاً</string>
+
+    <string name="text_usb">USB</string>
+    <string name="text_uart">UART</string>
+    <string name="text_spi">SPI</string>
+    <string name="text_encrypted">مشفر</string>
+    <string name="text_latent">كامن (Latent)</string>
+    <string name="text_lfd">LFD</string>
+    <string name="text_nfiq">NFIQ</string>
+    <string name="text_set_baud_rate">تعيين معدل الباود</string>
+    <string name="text_spi_com">SPI COM  :</string>
+    <string name="text_spi_com_default">/dev/spidev0.0</string>
+    <string name="text_speed">سرعة SPI:</string>
+
+    <string name="text_host">المضيف</string>
+    <string name="text_module">الوحدة</string>
+
+    <string name="text_wsq">WSQ</string>
+    <string name="text_jpeg2k">JPEG2K</string>
+
+    <string name="text_finger_area">منطقة البصمة</string>
+    <string name="text_no_finger">لا توجد بصمة</string>
+
+    <string name="text_baud_rate">معدل الباود:</string>
+    <string name="text_baud_rate_default">115200</string>
+    <string name="text_template_position">موقع القالب:</string>
+
+    <string name="text_Alg_Handshake_Init">تهيئة مصافحة الخوارزمية</string>
+
+    <string name="text_open">فتح الجهاز</string>
+
+    <string name="button_open">فتح</string>
+    <string name="button_close">إغلاق</string>
+    <string name="button_capture">التقاط</string>
+    <string name="button_video">فيديو</string>
+    <string name="button_video_on">إيقاف</string>
+    <string name="button_video_off">فيديو</string>
+
+    <string name="button_device_sn">الرقم التسلسلي</string>
+    <string name="button_device_version">إصدار الجهاز</string>
+
+    <string name="button_detect_finger">كشف الإصبع</string>
+    <string name="button_flash_capacity">السعة</string>
+
+    <string name="btn_match_finger">مطابقة</string>
+    <string name="btn_delete_mb">حذف</string>
+    <string name="btn_down_mb">تسجيل</string>
+    <string name="btn_upload_template">رفع</string>
+    <string name="btn_show_template">عرض</string>
+    <string name="btn_fingerprint_area">منطقة البصمة</string>
+    <string name="btn_image_quality">جودة الصورة</string>
+    <string name="btn_nfiq_score">درجة NFIQ</string>
+
+    <string name="btn_wsq_compress">ضغط WSQ</string>
+    <string name="btn_wsq_uncompress">فك ضغط WSQ</string>
+    <string name="btn_jpeg2k_compress">ضغط JPEG2K</string>
+    <string name="btn_jpeg2k_uncompress">فك ضغط JPEG2K</string>
+
+    <string name="btn_make_fir">ضغط FIR</string>
+    <string name="btn_unmake_fir">فك ضغط FIR</string>
+
+    <string name="btn_clear_mb">مسح</string>
+    <string name="btn_search">بحث</string>
+
+    <string name="btn_init">تهيئة</string>
+    <string name="btn_enroll">تسجيل</string>
+    <string name="btn_verify">تحقق</string>
+    <string name="btn_remove">إزالة</string>
+    <string name="btn_clear">مسح</string>
+    <string name="btn_db_show">عرض القاعدة</string>
+    <string name="btn_upload">رفع</string>
+    <string name="btn_download">تحميل</string>
+    <string name="btn_capacity">السعة</string>
+
+    <string name="btn_get_template_date">جلب بيانات القالب</string>
+    <string name="btn_get_image_date">جلب بيانات الصورة</string>
+    <string name="btn_get_fir_date_2005">جلب بيانات FIR (ISO 2005)</string>
+    <string name="btn_get_fir_date_2011">جلب بيانات FIR (ISO 2011)</string>
+    <string name="btn_get_fir_date_2004">جلب بيانات FIR (ANSI 2004)</string>
+    <string name="btn_get_fir_date_2009">جلب بيانات FIR (ANSI 2009)</string>
+    <string name="btn_get_device_info">جلب معلومات الجهاز</string>
+    <string name="btn_generate_key_pair">توليد زوج مفاتيح</string>
+    <string name="btn_read_ftm">قراءة FTM</string>
+    <string name="btn_capture_compress">التقاط وضغط وتشفير وتوقيع</string>
+
+    <string name="btn_nfiq">NFIQ</string>
+    <string name="btn_minutiae">التفاصيل (Minutiae)</string>
+    <string name="btn_finger_residual_alg_version">إصدار خوارزمية البقايا</string>
+    <string name="btn_live_alg_version">إصدار خوارزمية LFD</string>
+    <string name="btn_algorithm_version">إصدار الخوارزمية</string>
+    <string name="btn_device_sn">الرقم التسلسلي للجهاز</string>
+    <string name="btn_device_version">إصدار الجهاز</string>
+
+    <string name="btn_sdk_version">إصدار تعريف SDK</string>
+    <string name="btn_export_raw">تصدير Raw</string>
+    <string name="btn_export_bmp">تصدير BMP</string>
+    <string name="btn_export_template">تصدير القالب</string>
+
+    <string name="btn_alg_version">إصدار الخوارزمية</string>
+    <string name="title_algorithm_activation">تنشيط الخوارزمية</string>
+    <string name="title_tips">يرجى التنشيط قبل الاستخدام</string>
+
+    <string name="message_input_template">يرجى إدخال موقع القالب</string>
+    <string name="message_activation">يرجى إدخال موقع القالب للتنشيط</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_active">اذهب للتنشيط</string>
+
+    <string name="text_file_type">نوع الملف: </string>
+    <string name="btn_delete_file">حذف ملف</string>
+    <string name="btn_write_file">كتابة ملف</string>
+    <string name="btn_read_file">قراءة ملف</string>
+    <string name="text_location_id">معرف الموقع: </string>
+    <string name="hint_location_id">معرف الموقع 1 ~ 128</string>
+    <string name="btn_delete_data">حذف بيانات</string>
+    <string name="btn_write_data">كتابة بيانات</string>
+    <string name="btn_read_data">قراءة بيانات</string>
+
+    <string name="text_security">الأمان</string>
+    <string name="text_data_len">طول البيانات: </string>
+    <string name="btn_encode_base64">ترميز Base64</string>
+    <string name="btn_generate_digest">الملخص (Digest)</string>
+    <string name="btn_generate_rsa_key_pair">توليد زوج مفاتيح RSA</string>
+    <string name="btn_get_rsa_public_key">جلب مفتاح RSA العام</string>
+    <string name="btn_digital_signature_rsa_2048_with_sha256">ملخص مع SHA256</string>
+    <string name="btn_generate_session_key">مفتاح الجلسة</string>
+    <string name="btn_get_random_data">بيانات عشوائية</string>
+    <string name="btn_aes_gcm_no_padding_encryption">تشفير متماثل</string>
+    <string name="btn_aes_gcm_no_padding_decryption">فك تشفير متماثل</string>
+    <string name="btn_asymmetric_encryption_x509">تشفير X509</string>
+    <string name="btn_sign_data">توقيع البيانات</string>
+
+    <string name="text_l1_api">L1 API</string>
+    <string name="btn_get_pid_data">بيانات PID</string>
+    <string name="btn_cancel_pid_data">إلغاء بيانات PID</string>
+    <string name="btn_get_mode">جلب الوضع</string>
+    <string name="btn_set_mode_l0">ضبط وضع L0</string>
+    <string name="btn_set_mode_l1">ضبط وضع L1</string>
+    <string name="text_f_type">نوع f: </string>
+    <string name="text_f_count">عدد f: </string>
+    <string name="text_f_count_hint">1 ~ 10</string>
+    <string name="text_timeout">المهلة (بالثواني): </string>
+    <string name="text_timeout_hint_1">المهلة يجب أن تكون أكبر من fCount * 120</string>
+    <string name="text_timeout_hint_2">المهلة يجب أن تكون أكبر من fCount * 6</string>
+
+    <string name="str_register_employee">تسجيل موظف</string>
+    <string name="str_capture_fingerprint">التقاط بصمة الإصبع</string>
+    <string name="str_e_g_emp023">مثال: EMP023</string>
+    <string name="str_enter_full_name">أدخل الاسم الكامل</string>
+    <string name="str_add_new_employee_to_the_system">إضافة موظف جديد للنظام</string>
+    <string name="str_register">تسجيل</string>
+    <string name="str__22_employees_registered">%1$d موظفاً مسجلاً</string>
+    <string name="str_fingerprint_scanner">ماسح البصمات</string>
+    <string name="str__13_jan_2026">13 يناير 2026</string>
+
+    <string-array name="history_filters">
+        <item>الكل</item>
+        <item>اليوم</item>
+        <item>أسبوعي</item>
+        <item>شهري</item>
+    </string-array>
+    <string name="str_user_id">معرف المستخدم:</string>
+    <string name="str_name">الاسم </string>
+    <string name="str_delete_finger">حذف المستخدم؟ سيؤدي هذا إلى إزالة كافة البيانات.</string>
+    <string name="str_delete_mb">حذف</string>
+    <string name="str_cancel">إلغاء</string>
+
+        <string name="title_fingerprint_scanner">ماسح بصمات الأصابع</string>
+        <string name="title_reporting_screen">شاشة التقارير</string>
+
+        <string name="btn_english">الانجليزية</string>
+        <string name="btn_arabic">عربي</string>
+        <string name="action_ok">حسناً</string>
+        <string name="capture_fingerprint">التقاط البصمة</string>
+
+        <string name="status_place_finger">ضع إصبعك</string>
+        <string name="status_reading_finger">جاري قراءة الإصبع...</string>
+        <string name="status_searching_database">جاري البحث في قاعدة البيانات...</string>
+        <string name="status_ready_for_next">جاهز للمسح التالي</string>
+
+        <string name="error_fingerprint_not_recognized">لم يتم التعرف على البصمة</string>
+        <string name="error_user_not_registered">المستخدم غير مسجل</string>
+
+        <string name="dialog_title_success">تم تسجيل الحضور بنجاح</string>
+        <string name="dialog_title_alert">تنبيه الحضور</string>
+        <string name="attendance_success_message">تم تسجيل الحضور بنجاح للمعرف: %1$s</string>
+    <string name="str_place_your_finguer">ضع إصبعك</string>
+
+    <string name="str_device_information">معلومات الجهاز</string>
+    <string name="str_system_settings">إعدادات النظام</string>
+    <string name="str_connection_status">حالة الاتصال</string>
+    <string name="str_register_user">تسجيل مستخدم</string>
+    <string name="str_attendance_history">سجل الحضور</string>
+    <string name="str_export_logs_pdf_excel">تصدير السجلات (PDF/Excel)</string>
+
+    <string name="str_daily_scans">المسوحات اليومية</string>
+    <string name="str_pick_date">اختر التاريخ</string>
+    <string name="str_device_info_amp_version"><![CDATA[معلومات الجهاز والإصدار]]></string>
+    <string name="str_reporting">التقارير</string>
+    <string name="str_total_users">إجمالي المستخدمين</string>
+    <string name="str_total_scans">إجمالي عمليات المسح</string>
+    <string name="str_success_rate">معدل النجاح</string>
+    <string name="str_daily_scans_chart">مخطط المسوحات اليومية</string>
+    <string name="str_active_employees_report">تقرير الموظفين النشطين</string>
+    <string name="str_present">حاضر</string>
+    <string name="str_check_out">تسجيل الخروج</string>
+    <string name="str_check_in">تسجيل الدخول</string>
+
+    <string name="error_user_not_found">سجل المستخدم غير موجود في قاعدة البيانات</string>
+    <string name="error_wait_15_seconds">تم التحديث للتو.\nيرجى الانتظار 15 ثانية.</string>
+    <string name="str_welcome_msg">أهلاً %1$s\nوقت الدخول: %2$s (%3$s)</string>
+    <string name="str_goodbye_msg">وداعاً %1$s\nتم تحديث الخروج: %2$s</string>
+    <string name="str_late">متأخر</string>
+    <string name="str_in_time">09:30 ص</string>
+    <string name="str_out_time">06:10 م</string>
+    <string name="str_today_date">13-01-2026</string>
+</resources>

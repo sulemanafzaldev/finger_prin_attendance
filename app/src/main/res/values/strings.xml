@@ -1,0 +1,298 @@
+<resources>
+    <string name="app_name">Fingerprint_Demo</string>
+    <string name="text_log">Log</string>
+
+    <string name="text_device">Device</string>
+    <string name="text_info">Image Info</string>
+    <string name="text_template">Upload Template</string>
+    <string name="text_template_Type">Template Type: </string>
+    <string name="text_user_id">Input User Id: </string>
+    <string name="text_buffer_id">Input Buffer Id: </string>
+    <string name="text_buffer_id_hint">&#160;0 ~ %1$d</string>
+
+    <string name="text_image_Type">Image Type: </string>
+    <string name="text_fir_Type">Fir Type: </string>
+
+
+    <string name="title_device">Device</string>
+    <string name="title_finger">Finger</string>
+    <string name="title_module">Module</string>
+    <string name="title_host">Host</string>
+    <string name="title_tools">Tools</string>
+    <string name="title_fir">FIR (ISO 19794-4:2005)</string>
+
+
+    <string name="check_save">Auto Save</string>
+
+    <string name="text_com">COM  :</string>
+    <string name="text_com_default">/dev/ttyHSL2</string>
+    <string name="text_BAUDRATE">BAUDRATE</string>
+
+    <string name="text_detect_finger">Detect Finger</string>
+    <string name="text_sdk_version">SDK Version</string>
+    <string name="text_capture_finger">Capture Finger</string>
+    <string name="text_capture_finger_success">Capture Finger Success</string>
+
+    <string name="text_finger_image_size">Image Size</string>
+
+    <string name="text_upload_image">Upload Image</string>
+    <string name="text_device_version">Device Version:</string>
+    <string name="text_device_sn">Device SN:</string>
+    <string name="text_enroll_finger">Enroll Finger</string>
+    <string name="text_enroll_finger_success">Enroll Finger Success</string>
+
+    <string name="text_match_finger">Match Finger</string>
+    <string name="text_match_finger_success">Match Finger Success</string>
+
+    <string name="text_delete_finger">Delete Finger</string>
+    <string name="text_delete_finger_success">Delete Finger Success</string>
+
+    <string name="text_clear_finger">Clear Template</string>
+    <string name="text_search_finger">Search Finger</string>
+    <string name="text_upload_finger">Upload Finger Template</string>
+    <string name="text_upload_finger_success">Upload Finger Template Success</string>
+
+    <string name="text_init_alg">Algorithm initialization</string>
+    <string name="text_init_alg_success">Algorithm initialization Success</string>
+    <string name="text_please_capture_finger">Please capture finger image first</string>
+    <string name="text_please_upload_template_or_show">Please upload template form module or show template first</string>
+
+    <string name="text_please_capture_or_upload">Please capture finger image or upload template form module first</string>
+
+    <string name="text_usb">USB</string>
+    <string name="text_uart">UART</string>
+    <string name="text_spi">SPI</string>
+    <string name="text_encrypted">Encrypted</string>
+    <string name="text_latent">Latent</string>
+    <string name="text_lfd">LFD</string>
+    <string name="text_nfiq">NFIQ</string>
+    <string name="text_set_baud_rate">Set BaudRate</string>
+    <string name="text_spi_com">SPI COM  :</string>
+    <string name="text_spi_com_default">/dev/spidev0.0</string>
+    <string name="text_speed">SPI SPEED:</string>
+
+
+    <string name="text_host">Host</string>
+    <string name="text_module">Module</string>
+
+
+    <string name="text_wsq">WSQ</string>
+    <string name="text_jpeg2k">JPEG2K</string>
+
+    <string name="text_finger_area">Fingerprint Area</string>
+    <string name="text_no_finger">No Fingerprint</string>
+
+    <string name="text_baud_rate">BAUDRATE:</string>
+    <string name="text_baud_rate_default">115200</string>
+    <string name="text_template_position">Template position:</string>
+    <string name="hint_flash_capacity_count" translatable="false">1~1000</string>
+    <string name="hint_flash_user_count" translatable="false">1~100000</string>
+
+    <string name="text_Alg_Handshake_Init">Algorithm Handshake Initialization</string>
+
+    <string name="text_open">Open Device</string>
+
+    <string name="button_open">Open</string>
+    <string name="button_close">Close</string>
+    <string name="button_capture">Capture</string>
+    <string name="button_video">Video</string>
+    <string name="button_video_on">Stop</string>
+    <string name="button_video_off">Video</string>
+
+    <string name="button_device_sn">Device Sn</string>
+    <string name="button_device_version">Device Version</string>
+    <!--    <string name="button_device_sdk">SDK Version</string>-->
+
+    <string name="button_detect_finger">Detect Finger</string>
+    <string name="button_flash_capacity">capacity</string>
+
+    <string name="btn_match_finger">Match</string>
+    <string name="btn_delete_mb">delete</string>
+    <string name="btn_down_mb">enroll</string>
+    <string name="btn_upload_template">upload</string>
+    <string name="btn_show_template">show</string>
+    <string name="btn_fingerprint_area">Fingerprint Area</string>
+    <string name="btn_image_quality">Image Quality</string>
+    <string name="btn_nfiq_score">NFIQ Score</string>
+
+
+    <string name="btn_wsq_compress">WSQ Compress</string>
+    <string name="btn_wsq_uncompress">WSQ DeCompress</string>
+    <string name="btn_jpeg2k_compress">JPEG2K Compress</string>
+    <string name="btn_jpeg2k_uncompress">JPEG2K DeCompress</string>
+
+    <string name="btn_make_fir">Compress FIR</string>
+    <string name="btn_unmake_fir">DeCompress FIR</string>
+
+    <string name="btn_clear_mb">Clear</string>
+    <string name="btn_search">Search</string>
+
+    <string name="btn_init">Init</string>
+    <string name="btn_enroll">Enroll</string>
+    <string name="btn_verify">Verify</string>
+    <string name="btn_remove">Remove</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_db_show">DB Show</string>
+    <string name="btn_upload">Upload</string>
+    <string name="btn_download">Download</string>
+    <string name="btn_capacity">Capacity</string>
+
+
+    <string name="btn_get_template_date">Get Template Data</string>
+    <string name="btn_get_image_date">Get Image Data</string>
+    <string name="btn_get_fir_date_2005">Get FIR Data(ISO 2005)</string>
+    <string name="btn_get_fir_date_2011">Get FIR Data(ISO 2011)</string>
+    <string name="btn_get_fir_date_2004">Get FIR Data(ANSI 2004)</string>
+    <string name="btn_get_fir_date_2009">Get FIR Data(ANSI 2009)</string>
+    <string name="btn_get_device_info">GetDeviceInfo</string>
+    <string name="btn_generate_key_pair">Generate Key Pair</string>
+    <string name="btn_read_ftm">ReadFTM</string>
+    <string name="btn_capture_compress">CaptureCompressEncryptAndSign</string>
+
+
+    <string name="btn_nfiq">NFIQ</string>
+    <string name="btn_minutiae">MINUTIAE</string>
+    <string name="btn_finger_residual_alg_version">RESIDUAL ALG VERSION</string>
+    <string name="btn_live_alg_version">LFD ALG VERSION</string>
+    <string name="btn_algorithm_version">ALGORITHM VERSION</string>
+    <string name="btn_device_sn">DEVICE SN</string>
+    <string name="btn_device_version">DEVICE VERSION</string>
+
+
+    <string name="btn_sdk_version">SDK DRIVER VERSION</string>
+    <string name="btn_export_raw">Export Raw</string>
+    <string name="btn_export_bmp">Export BMP</string>
+    <string name="btn_export_template">Export Template</string>
+
+    <string name="btn_alg_version">Algorithm Version</string>
+    <string name="title_algorithm_activation">Algorithm Activation</string>
+    <string name="title_tips">Please activate before use</string>
+
+
+    <string name="message_input_template">Please input template position</string>
+
+
+    <string name="message_activation">Please input template position</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_active">Go activate</string>
+
+    <string name="text_file_type">File Type : </string>
+    <string name="btn_delete_file">DeleteFile</string>
+    <string name="btn_write_file">WriteFile</string>
+    <string name="btn_read_file">ReadFile</string>
+    <string name="text_location_id">Location ID : </string>
+    <string name="hint_location_id">Location ID 1 ~ 128</string>
+    <string name="btn_delete_data">DeleteData</string>
+    <string name="btn_write_data">WriteData</string>
+    <string name="btn_read_data">ReadData</string>
+
+    <string name="text_security">Security</string>
+    <string name="text_data_len">Data Length : </string>
+    <string name="btn_encode_base64">Encode Base64</string>
+    <string name="btn_generate_digest">Digest</string>
+    <string name="btn_generate_rsa_key_pair">Generate RSA Key Pair</string>
+    <string name="btn_get_rsa_public_key">Get RSA Public Key</string>
+    <string name="btn_digital_signature_rsa_2048_with_sha256">Digest With SHA256</string>
+    <string name="btn_generate_session_key">Session Key</string>
+    <string name="btn_get_random_data">Random Data</string>
+    <string name="btn_aes_gcm_no_padding_encryption">Symmetry Encrypt</string>
+    <string name="btn_aes_gcm_no_padding_decryption">Symmetry Decrypt</string>
+    <string name="btn_asymmetric_encryption_x509">Encryption X509</string>
+    <string name="btn_sign_data">SignData</string>
+
+    <string name="text_l1_api">L1 API</string>
+    <string name="btn_get_pid_data">PID Data</string>
+    <string name="btn_cancel_pid_data">Cancel PID Data</string>
+    <string name="btn_get_mode">Get Mode</string>
+    <string name="btn_set_mode_l0">Set L0 Mode</string>
+    <string name="btn_set_mode_l1">Set L1 Mode</string>
+    <string name="text_f_type">fType : </string>
+    <string name="text_f_count">fCount : </string>
+    <string name="text_f_count_hint">1 ~ 10</string>
+    <string name="text_timeout">Timeout(Unit:s) : </string>
+    <string name="text_timeout_hint_1">Timeout greater than fCount * 120</string>
+    <string name="text_timeout_hint_2">Timeout greater than fCount * 6</string>
+    <string name="large_text">
+        "Material is the metaphor.\n\n"
+
+        "A material metaphor is the unifying theory of a rationalized space and a system of motion."
+        "The material is grounded in tactile reality, inspired by the study of paper and ink, yet "
+        "technologically advanced and open to imagination and magic.\n"
+        "Surfaces and edges of the material provide visual cues that are grounded in reality. The "
+        "use of familiar tactile attributes helps users quickly understand affordances. Yet the "
+        "flexibility of the material creates new affordances that supercede those in the physical "
+        "world, without breaking the rules of physics.\n"
+        "The fundamentals of light, surface, and movement are key to conveying how objects move, "
+        "interact, and exist in space and in relation to each other. Realistic lighting shows "
+        "seams, divides space, and indicates moving parts.\n\n"
+
+    </string>
+    <string name="str_register_employee">Register Employee</string>
+    <string name="str_capture_fingerprint">Capture Fingerprint</string>
+    <string name="str_no_user_registered">No users are registered in the system. Please register a user to proceed with fingerprint scanning.</string>    <string name="str_e_g_emp023">e.g., EMP023</string>
+    <string name="str_enter_full_name">Enter full name</string>
+    <string name="str_add_new_employee_to_the_system">Add new employee to the system</string>
+    <string name="str_register">Register</string>
+    <string name="str__22_employees_registered">%1$d Employees Registered</string>
+    <string name="str_fingerprint_scanner">Fingerprint Scanner</string>
+    <string name="str__13_jan_2026">13 Jan 2026</string>
+    <string-array name="history_filters">
+        <item>All</item>
+        <item>Today</item>
+        <item>Weekly</item>
+        <item>Monthly</item>
+    </string-array>
+    <string name="str_user_id">User ID:</string>
+    <string name="str_name">Name</string>
+    <string name="str_delete_finger">Delete User? This will remove all data.</string>
+    <string name="str_delete_mb">Delete</string>
+    <string name="str_cancel">Cancel</string>
+    <string name="str_daily_scans">Daily Scans</string>
+    <string name="str_pick_date">Pick Date</string>
+    <string name="str_device_info_amp_version"><![CDATA[Device Info & Version]]></string>
+
+    <string name="title_fingerprint_scanner">Fingerprint Scanner</string>
+    <string name="title_reporting_screen">Reporting Screen</string>
+    <string name="btn_english">English</string>
+    <string name="btn_arabic">عربي</string>
+    <string name="action_ok">OK</string>
+    <string name="capture_fingerprint">Capture Fingerprint</string>
+    <string name="status_place_finger">Place your finger</string>
+    <string name="status_reading_finger">Reading Finger...</string>
+    <string name="status_searching_database">Searching Database...</string>
+    <string name="status_ready_for_next">Ready for Next Scan</string>
+
+    <string name="error_fingerprint_not_recognized">User not registered. Please contact admin</string>
+    <string name="error_user_not_registered">User not registered</string>
+
+    <string name="dialog_title_success">Attendance Success</string>
+    <string name="dialog_title_alert">Attendance Alert</string>
+    <string name="attendance_success_message">Attendance Successful for ID: %1$s</string>
+    <string name="str_place_your_finguer">Place your finger</string>
+    <string name="str_device_information">Device Information</string>
+    <string name="str_system_settings">System Settings</string>
+    <string name="str_connection_status">Connection Status</string>
+    <string name="str_register_user">Register User</string>
+    <string name="str_attendance_history">Attendance History</string>
+    <string name="str_export_logs_pdf_excel">Export Logs (PDF/Excel)</string>
+    <string name="str_reporting">Reporting</string>
+    <string name="str_total_users">Total Users</string>
+    <string name="str_total_scans">Total Scans</string>
+    <string name="str_success_rate">Success Rate</string>
+    <string name="str_daily_scans_chart">Daily Scans Chart</string>
+    <string name="str_active_employees_report">Active Employees Report</string>
+    <string name="str_present">Present</string>
+    <string name="str_check_out">Check Out</string>
+    <string name="str_check_in">Check In</string>
+
+    <string name="error_user_not_found">User record not found in Database</string>
+    <string name="error_wait_15_seconds">Already updated just now.\nPlease wait 2 seconds.</string>
+    <string name="str_welcome_msg">Welcome %1$s\nTime IN: %2$s (%3$s)</string>
+    <string name="str_goodbye_msg">Goodbye %1$s\nCheckOut Updated: %2$s</string>
+    <string name="str_late">Late</string>
+    <string name="str_in_time">09:30 AM</string>
+    <string name="str_out_time">06:10 PM</string>
+    <string name="str_today_date">13-01-2026</string>
+    <string name="str_present_with_count">Present (0)</string>
+    <string name="str_absent_with_count">Absent (0)</string>
+</resources>

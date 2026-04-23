@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/home_navigation.xml"
+    app:startDestination="@id/fingerprintScanningFragment">
+
+    <fragment
+        android:id="@+id/fingerprintScanningFragment"
+        android:name="com.example.fingerprint.ui.scan.FingerprintScanningFragment"
+        android:label="fragment_fingerprint_scanning"
+        tools:layout="@layout/fragment_fingerprint_scanning" />
+    <fragment
+        android:id="@+id/allUsersFragment"
+        android:name="com.example.fingerprint.ui.allusers.AllUsersFragment"
+        android:label="fragment_all_users"
+        tools:layout="@layout/fragment_all_users" >
+        <action
+            android:id="@+id/action_allUsersFragment_to_userHistoryFragment"
+            app:destination="@id/userHistoryFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.fingerprint.bottom.SettingsFragment"
+        android:label="fragment_settings"
+        tools:layout="@layout/fragment_settings" />
+    <fragment
+        android:id="@+id/userHistoryFragment"
+        android:name="com.example.fingerprint.ui.history.UserHistoryFragment"
+        android:label="fragment_user_history"
+        tools:layout="@layout/fragment_user_history" />
+    <fragment
+        android:id="@+id/reportingScreenFragment"
+        android:name="com.example.fingerprint.ui.reporting.ReportingScreenFragment"
+        android:label="fragment_reporting_screen"
+        tools:layout="@layout/fragment_reporting_screen" />
+    <fragment
+        android:id="@+id/serverConfigurationFragment"
+        android:name="com.example.fingerprint.ui.ServerConfigurationFragment"
+        android:label="ServerConfigurationFragment" />
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.fingerprint.ui.auth.LoginFragment"
+        android:label="LoginFragment" />
+</navigation>

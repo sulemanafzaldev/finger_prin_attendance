@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Outer soft glow -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="220dp"
+                android:startColor="#5533B5FF"
+                android:centerColor="#332196F3"
+                android:endColor="#00000000"/>
+        </shape>
+    </item>
+
+    <!-- Middle ring -->
+    <item
+        android:left="24dp"
+        android:top="24dp"
+        android:right="24dp"
+        android:bottom="24dp">
+        <shape android:shape="oval">
+            <stroke
+                android:width="3dp"
+                android:color="#66BBDEFB"/>
+            <solid android:color="#00000000"/>
+        </shape>
+    </item>
+
+    <!-- Inner subtle fill -->
+    <item
+        android:left="60dp"
+        android:top="60dp"
+        android:right="60dp"
+        android:bottom="60dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="120dp"
+                android:startColor="#332196F3"
+                android:endColor="#00000000"/>
+        </shape>
+    </item>
+
+</layer-list>
