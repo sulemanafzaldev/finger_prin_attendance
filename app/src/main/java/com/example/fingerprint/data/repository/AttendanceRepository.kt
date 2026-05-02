@@ -121,13 +121,13 @@ class AttendanceRepository @Inject constructor(
     fun markDailyAbsents(today: String) {
 
         val parsedDate = DateUtils.parseDate(today)
-        val cal = java.util.Calendar.getInstance()
+        val cal =Calendar.getInstance()
         cal.time = parsedDate!!
 
-        val dayOfWeek = cal.get(java.util.Calendar.DAY_OF_WEEK)
+        val dayOfWeek = cal.get(Calendar.DAY_OF_WEEK)
 
         // Sunday skip
-        if (dayOfWeek == java.util.Calendar.SUNDAY) return
+        if (dayOfWeek == Calendar.SUNDAY) return
 
         val employees = employeeDao.getAllEmployeesSync()
 
