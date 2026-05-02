@@ -1,4 +1,4 @@
-package com.example.fingerprint.api
+package com.example.fingerprint.network
 
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory

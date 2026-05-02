@@ -1,9 +1,7 @@
-package com.example.fingerprint.api
+package com.example.fingerprint.network
 
 import com.example.fingerprint.data.EmployeeDto
-import com.example.fingerprint.data.local.db.EmployeeEntity
 import com.example.fingerprint.response.RegisterResponse
-import okhttp3.ResponseBody
 import retrofit2.Call
 import retrofit2.Response
 import retrofit2.http.Body
@@ -23,7 +21,6 @@ interface ApiService {
     @POST("api/v3/user/register")
     fun registerUser(@Body body: Map<String, String>): Call<RegisterResponse>
 
-    // Aap ek alag data class bana sakte hain AttendanceHistory ke liye
     /*
         @POST("your-unique-webhook-id-history")
         suspend fun syncAttendance(@Body history: List<AttendanceHistory>): Response<Unit>

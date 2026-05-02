@@ -54,14 +54,13 @@ class ScanAttendanceViewModel @Inject constructor(
             if (todayAttendance == null) {
                 // --- SAHI COMPARISON LOGIC ---
                 val calendar = java.util.Calendar.getInstance()
-                val currentHour = calendar.get(java.util.Calendar.HOUR_OF_DAY) // 24-hour format
+                val currentHour = calendar.get(java.util.Calendar.HOUR_OF_DAY)
                 val currentMinute = calendar.get(java.util.Calendar.MINUTE)
 
                 // Office Time: 09:15
                 val officeHour = 9
                 val officeMinute = 15
 
-                // Agar ghanta 9 se zyada hai, YA ghanta 9 hai aur minute 15 se zyada hain
                 val isLate =
                     (currentHour > officeHour) || (currentHour == officeHour && currentMinute > officeMinute)
 
@@ -97,7 +96,6 @@ class ScanAttendanceViewModel @Inject constructor(
                 val lastUpdate =
                     if (todayAttendance.timeOutMillis > 0) todayAttendance.timeOutMillis else todayAttendance.timeInMillis
 
-                // 2 second ka gap same finger ke liye
                 if ((nowMillis - lastUpdate) < 2000) {
                     _uiEvent.value = Event(
                         AttendanceResult(

@@ -38,8 +38,8 @@ class LoginFragment : Fragment() {
         // Check if the user is already logged in
         if (pref.isLoggedIn()) {
             // If logged in, get the user data and show it on the screen
-            val username = pref.getUserName() // Get username
-            val email = pref.getEmail() // Get email
+            val username = pref.getUserName()
+            val email = pref.getEmail()
 
             // Show the user data (name and email) in the UI
       /*      binding.tvUserName.text = username

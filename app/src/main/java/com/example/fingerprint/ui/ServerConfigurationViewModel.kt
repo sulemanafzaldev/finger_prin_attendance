@@ -30,31 +30,33 @@ class ServerConfigurationViewModel @Inject constructor(
                 title = "User Profiles",
                 syncedCount = syncedUsers,
                 totalCount = totalUsers,
-                status = if (unsyncedUsers == 0) "sent" else "pending"
+                status = if (unsyncedUsers == 0) "sent" else "pending",
+                synDay = ""
             )
 
-            // In 3 cards ko abhi placeholder rakha hai.
-            // Jab aap attendanceDao / deviceLogDao / fingerprint sync add karoge
-            // to yahan actual counts laa lena.
-            val attendanceCard = DataSyncModel(
+         val attendanceCard = DataSyncModel(
                 title = "Attendance Records",
                 syncedCount = 0,
                 totalCount = 0,
-                status = "pending"
+                status = "pending",
+             synDay = ""
             )
 
             val fingerprintCard = DataSyncModel(
                 title = "Fingerprint Data",
                 syncedCount = 0,
                 totalCount = 0,
-                status = "pending"
+                status = "pending",
+                synDay = ""
+
             )
 
             val deviceLogCard = DataSyncModel(
                 title = "Device Logs",
                 syncedCount = 0,
                 totalCount = 0,
-                status = "pending"
+                status = "pending",
+                synDay = ","
             )
 
             _syncStatusList.postValue(

@@ -66,9 +66,7 @@ class HomeActivity : AppCompatActivity() {
                 val role = document.getString("role") ?: "employee"
 
                 if (role != "admin") {
-                    // ✅ Agar Employee hai to "Users" aur "Settings" menu se remove kar dein
-                    // Note: R.id.allUsersFragment aur R.id.settingsFragment aapke menu XML wali IDs honi chahiye
-                    binding.bottomNavigationView.menu.findItem(R.id.allUsersFragment)?.isVisible =
+                binding.bottomNavigationView.menu.findItem(R.id.allUsersFragment)?.isVisible =
                         false
                     binding.bottomNavigationView.menu.findItem(R.id.settingsFragment)?.isVisible =
                         false

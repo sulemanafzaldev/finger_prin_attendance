@@ -7,6 +7,7 @@ import com.example.fingerprint.data.local.db.attandece.AttendanceEntity
 import com.example.fingerprint.utils.DateUtils
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import java.util.Calendar
 import javax.inject.Inject
 
 class AttendanceRepository @Inject constructor(
@@ -71,34 +72,34 @@ class AttendanceRepository @Inject constructor(
     }
 
     fun syncMissingAbsentsForAllEmployees() {
+
         val employees = employeeDao.getAllEmployeesSync()
         val yesterday = DateUtils.getYesterdayDate()
 
         employees.forEach { emp ->
-            val records = attendanceDao.getAttendanceByEmpId(emp.empId)
 
+            val records = attendanceDao.getAttendanceByEmpId(emp.empId)
             if (records.isEmpty()) return@forEach
 
             val existingDates = records.map { it.date }.toHashSet()
 
-            val firstRecord = records.minByOrNull {
+            val firstDate = records.minByOrNull {
                 DateUtils.parseDate(it.date)?.time ?: Long.MAX_VALUE
-            } ?: return@forEach
+            }?.date ?: return@forEach
 
-            val firstDate = firstRecord.date
             val allDates = DateUtils.getDatesBetween(firstDate, yesterday)
 
-            //for working day sunday not allow
-            allDates.forEach { date ->
-                val parsed = DateUtils.parseDate(date)
-                val cal = java.util.Calendar.getInstance()
-                cal.time = parsed!!
+            allDates.forEach inner@{ date ->
 
-                val dayOfWeek = cal.get(java.util.Calendar.DAY_OF_WEEK)
+                val parsed = DateUtils.parseDate(date) ?: return@inner
 
-                if (dayOfWeek == java.util.Calendar.SUNDAY) return@forEach
+                val cal = Calendar.getInstance()
+                cal.time = parsed
+
+                if (cal.get(Calendar.DAY_OF_WEEK) == Calendar.SUNDAY) return@inner
 
                 if (!existingDates.contains(date)) {
+
                     attendanceDao.insert(
                         AttendanceEntity(
                             empId = emp.empId,
@@ -113,29 +114,20 @@ class AttendanceRepository @Inject constructor(
                     )
                 }
             }
-
-            /*
-             //for all day
-             allDates.forEach { date ->
-                 if (!existingDates.contains(date)) {
-                     attendanceDao.insert(
-                         AttendanceEntity(
-                             empId = emp.empId,
-                             fullName = emp.fullName,
-                             date = date,
-                             status = "Absent",
-                             timeIn = "--",
-                             timeOut = "--",
-                             timeInMillis = 0L,
-                             timeOutMillis = 0L
-                         )
-                     )
-                 }
-             }*/
         }
     }
 
+    //sundday check
     fun markDailyAbsents(today: String) {
+
+        val parsedDate = DateUtils.parseDate(today)
+        val cal = java.util.Calendar.getInstance()
+        cal.time = parsedDate!!
+
+        val dayOfWeek = cal.get(java.util.Calendar.DAY_OF_WEEK)
+
+        // Sunday skip
+        if (dayOfWeek == java.util.Calendar.SUNDAY) return
 
         val employees = employeeDao.getAllEmployeesSync()
 

@@ -5,7 +5,6 @@ class RegisterResponse {
     var user: UserData? = null
 }
 
-// UserData.java
 class UserData {
     var empId: String? = null
     var fullName: String? = null

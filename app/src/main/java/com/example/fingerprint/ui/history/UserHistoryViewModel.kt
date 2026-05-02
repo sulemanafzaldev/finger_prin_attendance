@@ -25,17 +25,6 @@ class UserHistoryViewModel @Inject constructor(
     private val _userInfo = MutableLiveData<AttendanceEntity?>()
     val userInfo: LiveData<AttendanceEntity?> = _userInfo
 
-  /*  fun loadHistory(empId: String) {
-        viewModelScope.launch {
-            val list = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
-                repository.getByEmpId(empId)
-            }
-            _history.value = list
-
-            if (list.isNotEmpty()) {
-                _userInfo.value = list[0]
-            }
-        }*/
 
   fun loadHistory(empId: String) {
       viewModelScope.launch {
@@ -160,21 +149,5 @@ class UserHistoryViewModel @Inject constructor(
             _history.postValue(updatedList)
         }
     }
-   /* fun syncAbsents() {
-        viewModelScope.launch(Dispatchers.IO) {
-
-            val today = DateUtils.getTodayDate()
-
-            val currentHour = java.util.Calendar.getInstance()
-                .get(java.util.Calendar.HOUR_OF_DAY)
-
-            if (currentHour < 18) return@launch
-
-            repository.markDailyAbsents(today)
-
-            val updatedList = repository.getAllAttendance()
-            _history.postValue(updatedList)
-        }
-    }*/
 
 }

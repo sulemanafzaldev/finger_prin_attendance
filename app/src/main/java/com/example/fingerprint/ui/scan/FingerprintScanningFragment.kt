@@ -215,11 +215,9 @@ class FingerprintScanningFragment : Fragment() {
     private fun updateScanningUI(isSuccess: Boolean, message: String) {
         if (_binding == null) return
 
-        // Status text set karein
         binding.tvStatus.text = message
         if (!isSuccess) {
         }
-        // Result ke waqt hum Lottie ko hi use karenge static icon ki jagah
         binding.lottieFinger.visibility = View.VISIBLE
         binding.ivFinger.visibility = View.GONE
 
@@ -231,10 +229,9 @@ class FingerprintScanningFragment : Fragment() {
             binding.viewCircleBg.backgroundTintList =
                 ColorStateList.valueOf(resources.getColor(R.color.light_green_bg, null))
 
-            // Success animation set karein
             binding.lottieFinger.setAnimation(R.raw.fingerprint_scanner)
             binding.lottieFinger.playAnimation()
-            binding.lottieFinger.loop(false) // Success animation ek baar kafi hai
+            binding.lottieFinger.loop(false)
 
         } else {
             // --- Error State ---
@@ -244,21 +241,13 @@ class FingerprintScanningFragment : Fragment() {
             binding.viewCircleBg.backgroundTintList =
                 ColorStateList.valueOf(resources.getColor(R.color.light_red_bg, null))
 
-            // Error animation set karein
             binding.lottieFinger.setAnimation(R.raw.error_fingerprint)
             binding.lottieFinger.playAnimation()
             binding.lottieFinger.loop(false)
         }
     }
 
-    /*  private fun handleSearchFailed(reason: String) {
-          if (attendanceHandled) return
-          attendanceHandled = true
 
-          // showAttendanceDialog(reason, false)
-          updateScanningUI(false, reason)
-          resetScanner()
-      }*/
     private fun handleSearchFailed(reason: String) {
         if (attendanceHandled) return
         attendanceHandled = true
@@ -266,42 +255,8 @@ class FingerprintScanningFragment : Fragment() {
         updateScanningUI(false, reason)
         speak(reason)
 
-        resetScanner() // Scanner ko wapis active karne ke liye
+        resetScanner()
     }
-
-    /*
-        private fun observeUiEvents() {
-            scanViewModel.uiEvent.observe(viewLifecycleOwner) { event ->
-                event.getContentIfNotHandled()?.let { result ->
-
-                    val finalMessage = if (result.messageResId != null) {
-                        val args = result.formatArgs?.map { arg ->
-                            if (arg is Int) getString(arg) else arg
-                        }?.toTypedArray() ?: emptyArray()
-
-                        getString(result.messageResId, *args)
-                    } else {
-                        result.message ?: ""
-                    }
-
-                    binding.tvStatus.text = finalMessage
-
-                    // --- VOICE NOTE LOGIC ---
-                    if (result.isSuccess) {
-                        when (result.messageResId) {
-                            R.string.str_welcome_msg -> playVoiceNote(R.raw.success_in)
-                            R.string.str_goodbye_msg -> playVoiceNote(R.raw.success_out)
-                            else -> playVoiceNote(R.raw.success_in) // Default success
-                        }
-                    } else {
-                        playVoiceNote(R.raw.error)
-                    }
-
-                    showAttendanceDialog(finalMessage, result.isSuccess)
-                }
-            }
-        }
-    */
     private fun observeUiEvents() {
         scanViewModel.uiEvent.observe(viewLifecycleOwner) { event ->
             event.getContentIfNotHandled()?.let { result ->
@@ -316,7 +271,6 @@ class FingerprintScanningFragment : Fragment() {
                     result.message ?: ""
                 }
 
-                // Message screen par text ki surat mein dikhta rahega
                 binding.tvStatus.text = finalMessage
 
                 /*   // --- VOICE NOTE LOGIC ---
@@ -346,10 +300,7 @@ class FingerprintScanningFragment : Fragment() {
                 } else {
                     speak("Error. Please try again")
                 }
-
-                // --- DIALOG KHATAM ---
-                // Ab direct scanner reset hoga 3 seconds baad (jo resetScanner mein defined hai)
-                resetScanner()
+  resetScanner()
             }
         }
     }
@@ -357,18 +308,16 @@ class FingerprintScanningFragment : Fragment() {
     private fun resetScanner() {
         resetJob?.cancel()
         resetJob = viewLifecycleOwner.lifecycleScope.launch {
-            delay(3000) // 3 seconds tak result animation dikhayein
+            delay(3000)
 
             if (_binding != null && isAdded) {
                 isProcessing = false
                 attendanceHandled = false
 
-                // UI ko normal state mein wapis layein
                 binding.tvStatus.setTextColor(resources.getColor(R.color.white, null))
                 binding.tvStatus.text = getString(R.string.str_capture_fingerprint)
                 binding.viewCircleBg.backgroundTintList = null // Default glow state
 
-                // Wapis scanning animation set karein
                 binding.lottieFinger.setAnimation(R.raw.fingerprint_scanner)
                 binding.lottieFinger.loop(true)
                 binding.lottieFinger.playAnimation()

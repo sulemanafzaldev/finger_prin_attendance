@@ -78,7 +78,6 @@ class AllUsersFragment : Fragment() {
             onMoreClick = { anchor, user ->
                 showPopupMenu(anchor, user)
             },
-            // 3. Yahan listener implement karein
             onListChanged = { isEmpty ->
                 updateEmptyState(isEmpty)
             }
@@ -158,14 +157,12 @@ class AllUsersFragment : Fragment() {
             val list = users.orEmpty()
             adapter.submitList(list)
 
-            // "All" count yahan update karein
             binding.tvFilterAll.text = "All (${list.size})"
 
             binding.rvAllUser.visibility = if (list.isEmpty()) View.GONE else View.VISIBLE
             binding.tvEmpty.visibility = if (list.isEmpty()) View.VISIBLE else View.GONE
         }
 
-        // Present count observer
         usersVm.presentCount.observe(viewLifecycleOwner) { count ->
             val safeCount = count ?: 0
             binding.tvFilterPresent.text = "Present ($safeCount)"
@@ -183,7 +180,6 @@ class AllUsersFragment : Fragment() {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
 
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {
-                // Use the correct method names
                 adapter.filterByStatus(selectedStatus)
                 adapter.filterByQuery(s?.toString().orEmpty())
             }

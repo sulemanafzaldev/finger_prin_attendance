@@ -7,7 +7,7 @@ data class EmployeeDto(
     val phoneNumber: String?,
     val createdDate: String,
     val isPresent: Boolean,
-    // Fingerprints ko String (Base64) mein bhejna hai
+    // Fingerprints  String (Base64)
     val fingerprintTemplate: String?,
     val fingerprintImage: String?
 )

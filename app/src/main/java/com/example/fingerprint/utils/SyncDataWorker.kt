@@ -5,7 +5,7 @@ import android.util.Base64
 import androidx.hilt.work.HiltWorker
 import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
-import com.example.fingerprint.api.ApiService
+import com.example.fingerprint.network.ApiService
 import com.example.fingerprint.data.EmployeeDto
 import com.example.fingerprint.data.local.db.EmployeeDao
 import dagger.assisted.Assisted
@@ -19,7 +19,6 @@ class SyncDataWorker @AssistedInject constructor(
     @Assisted params: WorkerParameters,
     private val employeeDao: EmployeeDao,
     private val apiService: ApiService
-    // yahan baad mein attendanceDao, deviceLogDao, fingerprintDao bhi inject karo
 ) : CoroutineWorker(context, params) {
 
     override suspend fun doWork(): Result = withContext(Dispatchers.IO) {

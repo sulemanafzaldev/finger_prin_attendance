@@ -1,6 +1,6 @@
 package com.example.fingerprint.di
 
-import com.example.fingerprint.api.ApiService
+import com.example.fingerprint.network.ApiService
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn

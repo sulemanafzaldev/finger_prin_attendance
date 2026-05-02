@@ -47,10 +47,8 @@ class AllUsersAdapter(
             tvInitials.text = getInitials(user.fullName)
             tvRole.text = user.role
 
-            // 1. Avatar Badge Logic (Show checkmark if present)
             ivUserStatus.visibility = if (user.isPresent) View.VISIBLE else View.GONE
 
-            // 2. Main Status Pill Logic
             when {
                 user.isPresent -> {
                     tvStatus.text = "Present"
@@ -112,7 +110,7 @@ class AllUsersAdapter(
                 when (currentStatus) {
                     "Present" -> user.isPresent
                     "Absent" -> !user.isPresent
-                    else -> true // "All" means no filter
+                    else -> true
                 }
             }
             .filter { user ->

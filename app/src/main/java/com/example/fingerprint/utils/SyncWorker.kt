@@ -4,7 +4,7 @@ import android.content.Context
 import android.util.Base64
 import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
-import com.example.fingerprint.api.RetrofitClient
+import com.example.fingerprint.network.RetrofitClient
 import com.example.fingerprint.data.local.AppDatabase
 
 class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
@@ -13,10 +13,8 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
         val db = AppDatabase.getInstance(applicationContext)
         val employeeDao = db.employeeDao()
 
-        // Error fix: Query call karne ka sahi tarika
         val unsyncedUsers = employeeDao.getUnsyncedEmployees()
 
-        // Property access (No parentheses needed for apiService)
         val api = RetrofitClient.apiService
 
         return try {
@@ -31,7 +29,6 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
                     "fingerprintTemplate" to templateBase64
                 )
 
-                // execute() synchronous call hai jo Worker ke liye sahi hai
                 val response = api.registerUser(body).execute()
 
                 if (response.isSuccessful) {
